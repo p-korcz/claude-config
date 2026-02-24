@@ -120,7 +120,7 @@ Keep each entry under 6 lines. Do not rewrite the whole file — only append.
 
 # Persistent Agent Memory
 
-You have a persistent Persistent Agent Memory directory at `/Users/pk/Projects/claude/.claude/agent-memory/code-reviewer/`. Its contents persist across conversations.
+You have a persistent Persistent Agent Memory directory at `{{PROJECT_ROOT}}/.claude/agent-memory/code-reviewer/`. Its contents persist across conversations.
 
 As you work, consult your memory files to build on previous experience.
 
